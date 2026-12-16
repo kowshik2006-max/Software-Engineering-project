@@ -1,0 +1,26 @@
+Task ID,Outline level,WP ID,Task name,Duration (hours),FS predecessor IDs,Resource
+1,1,,Increment 1,,,
+2,2,5.1,Scope and release planning,10.67,,Project Lead
+3,2,1.1,Data and access design,12.33,2,Backend Developer
+4,2,1.2,Authentication and administration,24.67,3,Backend Developer
+5,2,1.3,Complaint submission,20.67,3,Application Developer
+6,2,1.4,Intake and access verification,12.67,"4,5",QA Lead
+7,2,,Increment 1 review,0,6,Project Lead
+8,1,,Increment 2,,,
+9,2,2.1,Assignment and status design,10.67,7,Backend Developer
+10,2,2.2,Warden review and assignment,20.67,9,Backend Developer
+11,2,2.3,Student status tracking,16.0,9,Application Developer
+12,2,2.4,Assignment and tracking verification,12.67,"10,11",QA Lead
+13,2,,Increment 2 review,0,12,Project Lead
+14,1,,Increment 3,,,
+15,2,3.1,Staff work updates,20.67,13,Backend Developer
+16,2,3.2,Student resolution view,12.67,15,Application Developer
+17,2,3.3,Resolution workflow verification,12.67,16,QA Lead
+18,2,,Increment 3 review,0,17,Project Lead
+19,1,,Increment 4,,,
+20,2,4.1,Time based escalation,17.33,18,Backend Developer
+21,2,4.2,Lifecycle notification integration,20.67,20,Application Developer
+22,2,4.3,Complaint reports,16.0,20,Backend Developer
+23,2,4.4,Escalation and regression verification,20.67,"21,22",QA Lead
+24,2,5.2,Deployment and handover,12.67,23,Release Engineer
+25,2,,Increment 4 review,0,24,Project Lead
